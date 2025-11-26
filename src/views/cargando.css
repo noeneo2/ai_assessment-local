@@ -1,0 +1,350 @@
+.cargando-container1 {
+  width: 100%;
+  min-height: 100vh;
+  background-color: rgba(255, 255, 255, 1);
+  display: flex;
+  flex-direction: column;
+}
+ 
+.cargando-cargando {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #fff;
+  /*border: 2px solid #000;*/
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+ 
+.cargando-content {
+  width: 100%;
+  min-height: 100vh; /*para que ocupe como minimo toda la pantalla*/
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+ 
+.cargando-header {
+  width: 100%;
+  left: 0;
+  right: 0;
+  position: fixed;
+  top: 0;
+  padding-left:64px;
+  padding-top:24px;
+  padding-bottom: 16px;
+
+  display: flex;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 51, 1);
+  border-style: solid;
+  border-width: 0 0 1px;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+
+.cargando-footer {
+  width: 100%;
+  width: 100%;
+  left: 0;
+  right: 0;
+  position: fixed;
+  bottom: 0;
+  padding-left:64px;
+  padding-top:32px;
+  padding-bottom: 32px;
+
+  display: flex;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  border-color: rgba(0, 0, 51, 1);
+  border-style: solid;
+  border-width: 1px 0 0;
+  flex-direction: column;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.cargando-header-logo {
+  height: 24px;
+  width: 78px;
+  object-fit: cover;
+}
+
+.cargando-footer-logo {
+  height: 16px;
+  width: 54px;  
+  object-fit: contain;
+}
+
+.cargando-main-content {
+  display: flex;
+  /*padding: 80px 0 0;*/
+  overflow: hidden;
+  align-self: stretch;
+  align-items: center;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+}
+ 
+.cargando-div {
+  gap: 48px;
+  display: flex;
+  align-items: center;
+}
+ 
+.cargando-clippathgroup1 {
+  top: 0px;
+  left: 0px;
+  width: 78px;
+  height: 24px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.cargando-clip05707104601 {
+  top: 0px;
+  left: 0px;
+  width: 78px;
+  height: 24px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.cargando-vector10 {
+  top: 0px;
+  left: 0px;
+  width: 78px;
+  height: 24px;
+  position: absolute;
+}
+ 
+.cargando-group1 {
+  top: -0.00046777009265497327px;
+  left: -4.606047099287025e-8px;
+  width: 78.00070190429688px;
+  height: 24.00044059753418px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.cargando-upload-module {
+  display: flex;
+  padding: 48px 0;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.cargando-title {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+ 
+.cargando-text1 {
+  color: var(--dl-color-default-neoblue);
+  width: 418px;
+  height: auto;
+  font-size: 20px;
+  font-style: Medium;
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 500;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.cargando-loading-animation1 {
+  width: 346px;
+  height: 346px;
+}
+ 
+.cargando-page-links {
+  gap: 48px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  justify-content: space-between;
+}
+ 
+.cargando-logos {
+  gap: 12px;
+  height: 32px;
+  display: flex;
+  align-self: stretch;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+  justify-content: space-between;
+}
+ 
+.cargando-logo {
+  gap: 4px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+ 
+.cargando-logonegro-neo12 {
+  width: 54px;
+  height: 16px;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  align-items: flex-start;
+  flex-shrink: 0;
+}
+ 
+.cargando-clippathgroup2 {
+  top: 0px;
+  left: 0px;
+  width: 54px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.cargando-clip05707104602 {
+  top: 0px;
+  left: 0px;
+  width: 54px;
+  height: 16px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.cargando-vector16 {
+  top: 0px;
+  left: 0px;
+  width: 54px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.cargando-group2 {
+  top: -0.00022362946765497327px;
+  left: -4.606047099287025e-8px;
+  width: 54.000484466552734px;
+  height: 16.000293731689453px;
+  display: flex;
+  position: absolute;
+  align-items: flex-start;
+  flex-shrink: 1;
+}
+ 
+.cargando-vector17 {
+  top: 0.0003313880879431963px;
+  left: 4.606047099287025e-8px;
+  width: 17px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.cargando-vector18 {
+  top: 0.0003315064823254943px;
+  left: 4.619504877296956e-16px;
+  width: 17px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.cargando-vector19 {
+  top: 0.00022362946765497327px;
+  left: 18.619718551635742px;
+  width: 17px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.cargando-vector20 {
+  top: 7.555734634399414px;
+  left: 19.08472442626953px;
+  width: 16px;
+  height: 1px;
+  position: absolute;
+}
+ 
+.cargando-vector21 {
+  top: -0.000021276369807310402px;
+  left: 37.2418212890625px;
+  width: 17px;
+  height: 16px;
+  position: absolute;
+}
+ 
+.cargando-footer-link-column {
+  gap: 8px;
+  width: 240px;
+  display: flex;
+  align-items: flex-start;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+ 
+.cargando-text2 {
+  color: var(--dl-color-default-gris);
+  height: auto;
+  font-size: 12px;
+  font-style: SemiBold;
+  text-align: center;
+  font-family: Montserrat;
+  font-weight: 600;
+  line-height: normal;
+  font-stretch: normal;
+  text-decoration: none;
+}
+ 
+.cargando-link {
+  display: contents;
+}
+ 
+.cargando-container2 {
+  right: 50px;
+  border: 1px solid #ffffff5c;
+  bottom: 30px;
+  display: flex;
+  z-index: 22;
+  position: fixed;
+  box-shadow: 5px 5px 10px 0px rgba(31, 31, 31, 0.4);
+  min-height: auto;
+  align-items: center;
+  padding-top: 8px;
+  padding-left: 12px;
+  border-radius: 8px;
+  padding-right: 12px;
+  padding-bottom: 8px;
+  backdrop-filter: blur(6px);
+  background-color: rgba(41, 41, 41, 0.41);
+}
+ 
+.cargando-icon1 {
+  width: 24px;
+  margin-right: 4px;
+}
+ 
+.cargando-text3 {
+  color: white;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+}
